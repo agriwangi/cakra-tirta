@@ -1,0 +1,1 @@
+window.CFG = { GAS_URL: 'https://script.google.com/macros/s/AKfycbwKn7z-QfGCEwE5JFyl9febAWwpwFaoop1zWRa2Iwd0GeYv0cqJNxWM4wLBnC-8sQuu/exec', VERSI: '1.0' };
